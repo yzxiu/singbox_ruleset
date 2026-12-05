@@ -1,0 +1,55 @@
+{
+  "rules": [
+    {
+      "domain": [
+        "ptt3.cc",
+        "dcard.link",
+        "dcard.io",
+        "ptt.cc",
+        "ptt2.cc",
+        "dcard.cc",
+        "dcard.tw"
+      ],
+      "domain_suffix": [
+        "wikipedia.com",
+        "w.wiki",
+        "wikileaks.org",
+        ".dcard.tw",
+        "redditmail.com",
+        "mediawiki.org",
+        "toolforge.org",
+        "wikiversity.org",
+        "wikiquote.org",
+        "reddituploads.com",
+        "wiktionary.org",
+        "wikisource.org",
+        ".dcard.cc",
+        "wikibooks.org",
+        "wikimediacloud.org",
+        "redditstatic.com",
+        "wikivoyage.org",
+        ".ptt.cc",
+        "reddituploads.com.cdn-cf.behance.net",
+        ".dcard.io",
+        ".ptt2.cc",
+        "imgurinc.com",
+        "wikimediafoundation.org",
+        "wmfusercontent.org",
+        "imgur.com",
+        ".dcard.link",
+        "wikimedia.org",
+        "wikidata.org",
+        "redd.it",
+        ".ptt3.cc",
+        "reddituploads.com.cdn-cf.dropbox.com",
+        "wikinews.org",
+        "wikipedia.org",
+        "wmcloud.org",
+        "redditmedia.com",
+        "reddit.com",
+        "wmflabs.org"
+      ]
+    }
+  ],
+  "version": 2
+}

@@ -1,0 +1,21 @@
+{
+  "rules": [
+    {
+      "domain_suffix": [
+        "tesla-cdn.thron.com",
+        "teslamotors.com",
+        "teslamotors.cn",
+        "teslamotors.com.cn",
+        "teslaenergy.services",
+        "teslazta.net",
+        "tesla.com",
+        "tesla.services",
+        "solarcity.com",
+        "tesla.com.cn",
+        "ts.la",
+        "tesla-cdn.thron.cn"
+      ]
+    }
+  ],
+  "version": 2
+}

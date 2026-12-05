@@ -1,0 +1,20 @@
+{
+  "rules": [
+    {
+      "domain_suffix": [
+        "yanchupiaojia.com",
+        "damaicdn.cn",
+        "baotoo.com",
+        "damai.cn",
+        "maitix.net",
+        "maitix.com",
+        "piao.com.cn",
+        "piaogroup.com",
+        "jtwsm.cn",
+        "dmcdn.cn",
+        "maikr.com"
+      ]
+    }
+  ],
+  "version": 2
+}

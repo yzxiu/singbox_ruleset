@@ -1,0 +1,31 @@
+{
+  "rules": [
+    {
+      "domain_suffix": [
+        "dospy.com",
+        "tgbus.com",
+        "tgbusdata.cn",
+        "766er.com",
+        "178.net",
+        "ngacn.cc",
+        "766.com",
+        "psnine.com",
+        "a9vg.com",
+        "178.com",
+        "carry6.com",
+        "carry6.cn",
+        "xyous.com",
+        "nga.cn",
+        "766app.com",
+        "carry6.net",
+        "nga.wiki",
+        "bjyueshenzj.com",
+        "766test.com",
+        "ngabbs.com",
+        "stargame.com",
+        "bigccq.cn"
+      ]
+    }
+  ],
+  "version": 2
+}

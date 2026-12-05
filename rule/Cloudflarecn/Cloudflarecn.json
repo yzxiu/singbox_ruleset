@@ -1,0 +1,23 @@
+{
+  "rules": [
+    {
+      "domain_suffix": [
+        "cloudflarecn.net",
+        "cloudflareinsights-cn.com",
+        "cloudflare-cn.com",
+        "cloudflareprod.com",
+        "cloudflarestoragegw.com",
+        "cftest8.com",
+        "cftest5.cn",
+        "cf-ns.site",
+        "cf-ns.net",
+        "cf-ns.com",
+        "cf-ns.tech",
+        "cftest7.com",
+        "cloudflarestaging.com",
+        "cftest6.cn"
+      ]
+    }
+  ],
+  "version": 2
+}

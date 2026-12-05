@@ -1,0 +1,15 @@
+{
+  "rules": [
+    {
+      "domain_suffix": [
+        "openaboc.cn",
+        "openaboc.com",
+        "abchina.com",
+        "95599.cn",
+        "bscabank.com",
+        "openaboc.com.cn"
+      ]
+    }
+  ],
+  "version": 2
+}

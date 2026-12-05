@@ -1,0 +1,46 @@
+{
+  "rules": [
+    {
+      "domain_suffix": [
+        "tudou.com",
+        "soku.com",
+        "youku.com",
+        "0co3geye.cn",
+        "wingsmobiletek.cn",
+        "yoqoo.net",
+        "b82yxres.cn",
+        "e8h2ty.tdum.alibaba.com",
+        "kuxiaomiao.net",
+        "wenyupages.com",
+        "yodou.com",
+        "yoqoo.tv",
+        "2isbbess.cn",
+        "52mtkvideo.cn",
+        "9xsecndns.cn",
+        "youku.com.cn",
+        "sogoodtech1.cn",
+        "kuxiaomiao.com",
+        "33lwhaoinc.cn",
+        "yoku.net.cn",
+        "kuxiaomiao.cn",
+        "wwc.alicdn.com",
+        "ykimg.com",
+        "yoqoo.net.cn",
+        "yoqoo.com",
+        "sk2cdsnw.cn",
+        "gamenow.club",
+        "kuxiaomiao.com.cn",
+        "ns6mitkxo.cn",
+        "ukoo.com.cn",
+        "kumiao.com",
+        "kumiao.tv",
+        "youku.org",
+        "youqoo.net"
+      ],
+      "ip_cidr": [
+        "106.11.0.0/16"
+      ]
+    }
+  ],
+  "version": 2
+}

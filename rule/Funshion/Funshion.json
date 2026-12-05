@@ -1,0 +1,19 @@
+{
+  "rules": [
+    {
+      "domain_suffix": [
+        "jvcsmart.com.cn",
+        "funshion.com",
+        "jvcsmart.cn",
+        "9iwanwan.com",
+        "9ixiuxiu.com",
+        "funshion.tv",
+        "fun.tv",
+        "fspcdn.com",
+        "ibidian.com",
+        "funshion.net"
+      ]
+    }
+  ],
+  "version": 2
+}

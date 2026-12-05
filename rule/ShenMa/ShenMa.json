@@ -1,0 +1,22 @@
+{
+  "rules": [
+    {
+      "domain_suffix": [
+        "xiaoshuo3-sm.com",
+        "xiaoshuo1-sm.com",
+        "uczzd.com.cn",
+        "xiaoshuo2-sm.com",
+        "yisou.com",
+        "uczzd.net",
+        "smapi.cn",
+        "uczzd.cn",
+        "uczzd.com",
+        "xiaoshuo5-sm.com",
+        "xiaoshuo4-sm.com",
+        "shenma-inc.com",
+        "sm.cn"
+      ]
+    }
+  ],
+  "version": 2
+}

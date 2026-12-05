@@ -1,0 +1,16 @@
+{
+  "rules": [
+    {
+      "domain_suffix": [
+        "opstatics.com",
+        "oneplus.cn",
+        "oneplus.com",
+        "h2os.com",
+        "oneplus.net",
+        "oneplusbbs.com",
+        "oneplusmobile.com"
+      ]
+    }
+  ],
+  "version": 2
+}

@@ -1,0 +1,34 @@
+{
+  "rules": [
+    {
+      "domain_suffix": [
+        "xn--qhrx81fxh2a.xn--55qx5d.hk",
+        "mcdonalds.se",
+        "mcdonaldsparties.com.au",
+        "mcdonalds.it",
+        "4008-517-517.cn",
+        "mcdonalds.com",
+        "mcdonaldsparties.co.nz",
+        "mcdonalds.ca",
+        "happymeal.com.au",
+        "mcdonalds.hk",
+        "mcdelivery.com.sg",
+        "mcdelivery.com.my",
+        "mcdelivery.com.au",
+        "mcdindonesia.com",
+        "mcdonalds.no",
+        "mcdonalds.co.uk",
+        "aboutmcdonalds.com",
+        "mcdelivery.co.id",
+        "mcdelivery.co.kr",
+        "happymeal.co.nz",
+        "mcdelivery.com.tw",
+        "mcdonaldsarabia.com",
+        "mcd.com",
+        "mcdonalds.com.hk",
+        "mcdonalds.com.cn"
+      ]
+    }
+  ],
+  "version": 2
+}

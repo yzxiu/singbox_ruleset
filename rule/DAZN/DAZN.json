@@ -1,0 +1,29 @@
+{
+  "rules": [
+    {
+      "domain_keyword": [
+        "voddazn"
+      ],
+      "domain_suffix": [
+        "dcblivedazn.akamaized.net",
+        "control.kochava.com",
+        "dazn-api.com",
+        "dc2-vodhls-perform.secure.footprint.net",
+        "dazndn.com",
+        "dca-ll-livedazn-dznlivejp.s.llnwi.net",
+        "logx.optimizely.com",
+        "dcalivedazn.akamaized.net",
+        "dca-ll-voddazn-dznvodjp.s.llnwi.net",
+        "indazn.com",
+        "s.yimg.jp",
+        "d1sgwhnao7452x.cloudfront.net",
+        "dazn.com",
+        "intercom.io",
+        "sentry.io",
+        "indaznlab.com",
+        "d151l6v8er5bdm.cloudfront.net"
+      ]
+    }
+  ],
+  "version": 2
+}

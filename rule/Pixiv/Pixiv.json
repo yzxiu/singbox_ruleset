@@ -1,0 +1,17 @@
+{
+  "rules": [
+    {
+      "domain_suffix": [
+        "pixiv.cat",
+        "fanbox.cc",
+        "pixiv.net",
+        "pixiv.co.jp",
+        "pixiv.org",
+        "pximg.net",
+        "pixiv.me",
+        "booth.pm"
+      ]
+    }
+  ],
+  "version": 2
+}
