@@ -1,0 +1,46 @@
+{
+  "rules": [
+    {
+      "domain_suffix": [
+        "ucgslb.top",
+        "cdndo.com",
+        "ucloudadmin.com",
+        "ucloudstack.net",
+        "uclouduewaf.com",
+        "ugslb.com",
+        "ugslb2.net",
+        "ucgslb.com",
+        "ugslb.cn",
+        "ucloudgda.com",
+        "ufileos.com",
+        "ucgslb.net",
+        "ecloud-gdu.com",
+        "ucloud.com.cn",
+        "ucgslb.info",
+        "unaming.net",
+        "ucloudufile.com",
+        "urtc.com.cn",
+        "ucgslb.cn",
+        "ucloudstack.cn",
+        "u-cdn.net",
+        "ipbaohe.com",
+        "ucloudoss.com",
+        "ucloudapi.com",
+        "ucloudstack.com",
+        "uhasadmin.com",
+        "fshark.cn",
+        "ipssh.net",
+        "ugslb.top",
+        "ugslb.net",
+        "ugslb.info",
+        "ucloud.cn",
+        "uewaf.com",
+        "ibusre.cn",
+        "ucloud365.com",
+        "u-cdn.com",
+        "urome.cn"
+      ]
+    }
+  ],
+  "version": 2
+}

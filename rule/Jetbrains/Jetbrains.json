@@ -1,0 +1,23 @@
+{
+  "rules": [
+    {
+      "domain_suffix": [
+        "jetbrains.com",
+        "jetbrains.io",
+        "intellij.org",
+        "jetbrains.team",
+        "intellij.com",
+        "kotlinconf.com",
+        "jetbrains.space",
+        "kotlinlang.org",
+        "grazie.ai",
+        "intellij.net",
+        "jetbrains.net",
+        "jetbrains.org",
+        "jetbrains.ai",
+        "datalore.io"
+      ]
+    }
+  ],
+  "version": 2
+}

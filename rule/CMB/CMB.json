@@ -1,0 +1,47 @@
+{
+  "rules": [
+    {
+      "domain_suffix": [
+        "cmf.ltd",
+        "cmbchina.cn",
+        "cmbchina.biz",
+        "cmbt.cn",
+        "chndoi.net",
+        "cnkidoi.com",
+        "chndoi.org",
+        "cnkidoi.cn",
+        "cmbuat.com",
+        "cignacmbamc.com",
+        "cmfchina.com",
+        "cnki.net",
+        "wuxizazhi.net",
+        "cignacmb-ipmi.com",
+        "cmbchina.com",
+        "wuxizazhi.net.cn",
+        "8008205555.com",
+        "cmbwinglungbank.com",
+        "cmbi.com.hk",
+        "chndoi.com",
+        "cmfunds.cn",
+        "wuxizazhi.cn",
+        "wuxizazhi.com.cn",
+        "chndoi.cn",
+        "bbf.org.cn",
+        "cmbimg.com",
+        "8008205555.cn",
+        "cmf.biz",
+        "cnkidoi.org",
+        "wuxizazhi.com",
+        "cmb-leasing.com",
+        "bjsbnet.com",
+        "cnkidoi.net",
+        "chndoi.com.cn",
+        "test-cignacmb.com",
+        "cignacmb.com",
+        "cmburl.cn",
+        "cmbimg.cn"
+      ]
+    }
+  ],
+  "version": 2
+}

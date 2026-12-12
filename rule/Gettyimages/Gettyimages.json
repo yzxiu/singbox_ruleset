@@ -1,0 +1,34 @@
+{
+  "rules": [
+    {
+      "domain_suffix": [
+        "gettyimages.ch",
+        "gettyimages.in",
+        "gettyimages.com",
+        "gettyimages.es",
+        "gettyimages.no",
+        "gettyimages.fi",
+        "gettyimages.nl",
+        "gettyimages.com.au",
+        "gettyimages.co.nz",
+        "gettyimages.at",
+        "gettyimages.se",
+        "gettyimages.ae",
+        "gettyimages.ie",
+        "gettyimages.it",
+        "gettyimages.be",
+        "gettyimages.ca",
+        "gettyimages.hk",
+        "gettyimages.com.br",
+        "gettyimages.de",
+        "gettyimages.com.mx",
+        "gettyimages.co.uk",
+        "gettyimages.fr",
+        "gettyimages.co.jp",
+        "gettyimages.pt",
+        "gettyimages.dk"
+      ]
+    }
+  ],
+  "version": 2
+}

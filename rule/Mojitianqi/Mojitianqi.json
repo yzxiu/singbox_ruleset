@@ -1,0 +1,16 @@
+{
+  "rules": [
+    {
+      "domain_suffix": [
+        "moweather.com",
+        "mojicb.com",
+        "mojitest.com",
+        "mojichina.com",
+        "moji.com",
+        "xiaomo.cn",
+        "airnut.com"
+      ]
+    }
+  ],
+  "version": 2
+}

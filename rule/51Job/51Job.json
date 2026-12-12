@@ -1,0 +1,28 @@
+{
+  "rules": [
+    {
+      "domain_suffix": [
+        "wuyoudagong.com",
+        "yingjiesheng.org",
+        "51mdd.com",
+        "51jingying.com",
+        "correlation-one.cn",
+        "yingjiesheng.com",
+        "51miduoduo.com",
+        "51laiqiang.com",
+        "maketion.com",
+        "xinghua.org.cn",
+        "51jobcdn.com",
+        "ibmcampus.com",
+        "yingjiesheng.net",
+        "51ideal.com",
+        "zhiding.com.cn",
+        "51job.com",
+        "51hr.com",
+        "coolping.com",
+        "myyjs.com"
+      ]
+    }
+  ],
+  "version": 2
+}

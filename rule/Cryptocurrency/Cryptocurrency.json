@@ -1,0 +1,52 @@
+{
+  "rules": [
+    {
+      "domain_suffix": [
+        "bitmex.com",
+        "pancakeswap.finance",
+        "binance.com",
+        "bybit.com",
+        "aimoon.com",
+        "aicoin.com",
+        "korbit.co.kr",
+        "coinbase.com",
+        "huobi.com",
+        "zb.com",
+        "coincheck.com",
+        "liquid.com",
+        "binance.me",
+        "bnbstatic.com",
+        "aex.com",
+        "uniswap.org",
+        "bnappzh.com",
+        "bithumb.com",
+        "okex.com",
+        "coingecko.com",
+        "binance.cc",
+        "gemini.com",
+        "kucoin.com",
+        "bitstamp.net",
+        "binance.us",
+        "ftx.com",
+        "gate.io",
+        "coinone.co.kr",
+        "bitcointalk.org",
+        "bntrace.com",
+        "kraken.com",
+        "binance.cloud",
+        "bitfinex.com",
+        "poloniex.com",
+        "sushi.com",
+        "bnappzh.co",
+        "okx.com",
+        "bittrex.com",
+        "debank.com",
+        "bibox.com",
+        "coinmarketcap.com",
+        "etherscan.io",
+        "binance.im"
+      ]
+    }
+  ],
+  "version": 2
+}

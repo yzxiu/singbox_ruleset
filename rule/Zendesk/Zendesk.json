@@ -1,0 +1,15 @@
+{
+  "rules": [
+    {
+      "domain_suffix": [
+        "outbound.io",
+        "zndsk.com",
+        "zdusercontent.com",
+        "zendesk.com",
+        "zopim.com",
+        "zdassets.com"
+      ]
+    }
+  ],
+  "version": 2
+}

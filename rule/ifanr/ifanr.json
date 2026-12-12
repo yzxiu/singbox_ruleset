@@ -1,0 +1,43 @@
+{
+  "rules": [
+    {
+      "domain_suffix": [
+        "jmp.gd",
+        "coolbuy.com",
+        "ifanr.cn",
+        "ifanrcloud.com",
+        "minapp.com",
+        "ifanrusercontent.com",
+        "ifanr.com",
+        "socialbasecustomercontent.com",
+        "xiaoapp.io",
+        "wantwu.com",
+        "ifanrprod.net",
+        "ifdesignstudio.cn",
+        "haomaishe.com",
+        "ifdesigninc.cn",
+        "weimen.hu",
+        "dongchehui.net",
+        "socialbase.cn",
+        "appsolution.cc",
+        "ifanr.in",
+        "ifanrprod.com",
+        "wuzhii.com",
+        "xiaoma.io",
+        "bitbe.at",
+        "triorder.com",
+        "ifanrprod.cn",
+        "01hub.com",
+        "menhu.io",
+        "tyqian.com",
+        "socialbaseusercontent.com",
+        "fabu.io",
+        "minshop.com",
+        "app.so",
+        "zhixiaochengxu.com",
+        "mindstore.io"
+      ]
+    }
+  ],
+  "version": 2
+}

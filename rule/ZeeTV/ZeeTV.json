@@ -1,0 +1,18 @@
+{
+  "rules": [
+    {
+      "domain_suffix": [
+        "zeebioskop.com",
+        "zeeuk.com",
+        "zee5.in",
+        "zee5.tv",
+        "zee5.com",
+        "zeetv.co.uk",
+        "z5.app",
+        "zeetv.com",
+        "z5.com"
+      ]
+    }
+  ],
+  "version": 2
+}
