@@ -1,0 +1,53 @@
+{
+  "rules": [
+    {
+      "domain_suffix": [
+        "ebay.nl",
+        "ebay.com.ar",
+        "ebaystatic.com",
+        "ebay.co.uk",
+        "ebay.de",
+        "ebayimg.com",
+        "ebay.co.nz",
+        "ebay.pk",
+        "ebayprivacycenter.com",
+        "ebay.es",
+        "ebay.com.sg",
+        "ebay.in",
+        "ebaymainstreet.com",
+        "ebay.at",
+        "ebay.com.mt",
+        "ebay.cn",
+        "ebay.co.za",
+        "ebay.com",
+        "ebay.ie",
+        "ebay.fr",
+        "ebay.be",
+        "ebay.ph",
+        "ebay.com.ph",
+        "g9.co.kr",
+        "ebay.pl",
+        "ebay.co.krhe",
+        "ebay.com.hk",
+        "e-bay.it",
+        "ebay.com.au",
+        "ebay.ca",
+        "ebay-us.com",
+        "ebay.lt",
+        "ebaykorea.com",
+        "ebay.it",
+        "ebay.ch",
+        "gmarket.co.kr",
+        "about.co.kr",
+        "esmplus.com",
+        "ebaycdn.net",
+        "auction.co.kr",
+        "ebayinc.com",
+        "ebay.com.ec",
+        "ebay.co.ve",
+        "ebayrtm.com"
+      ]
+    }
+  ],
+  "version": 2
+}

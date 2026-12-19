@@ -1,0 +1,31 @@
+{
+  "rules": [
+    {
+      "domain_suffix": [
+        "api-p.videomarket.jp",
+        "tenco.cc",
+        "ddo.jp",
+        "wheel-soft.com",
+        "akatsukiworks.com",
+        "akabeesoft2.com",
+        "dmmapis.com",
+        "akabeesoft3.com",
+        "hibiki-site.com",
+        "dmm.com",
+        "minori.ph",
+        "dmmrex.com",
+        "dmm-extension.com",
+        "cosmiccute.com",
+        "dmm.hk",
+        "alicesoft.com",
+        "dmm.co.jp",
+        "navismithapis-cdn.com"
+      ],
+      "ip_cidr": [
+        "125.6.189.7/32",
+        "203.104.209.7/32"
+      ]
+    }
+  ],
+  "version": 2
+}

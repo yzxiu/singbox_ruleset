@@ -1,0 +1,17 @@
+{
+  "rules": [
+    {
+      "domain_suffix": [
+        "packer.io",
+        "consul.io",
+        "vagrantup.com",
+        "vaultproject.io",
+        "vagrantcloud.com",
+        "hashicorp.com",
+        "terraform.io",
+        "nomadproject.io"
+      ]
+    }
+  ],
+  "version": 2
+}

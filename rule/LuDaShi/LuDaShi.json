@@ -1,0 +1,26 @@
+{
+  "rules": [
+    {
+      "domain_suffix": [
+        "kejids.com",
+        "birdpaper.cn",
+        "ludan.cn",
+        "xiaoluerhuo.com",
+        "xiaoluhaohuo.com",
+        "taojike.cn",
+        "ludashi.cn",
+        "monidashi.cn",
+        "youhua.com",
+        "dualspace.com",
+        "superlitetech.com",
+        "ludashi.com",
+        "kejids.cn",
+        "monidashi.com.cn",
+        "dualspacetech.com",
+        "easyclean.fun",
+        "xiaoluyouxuan.com"
+      ]
+    }
+  ],
+  "version": 2
+}

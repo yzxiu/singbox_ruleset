@@ -1,0 +1,34 @@
+{
+  "rules": [
+    {
+      "domain_suffix": [
+        "eloquaeditors.com",
+        "java",
+        "java.com",
+        "bronto.com",
+        "eloquapreview.com",
+        "addthis.com",
+        "sun.com",
+        "oracleimg.com",
+        "java.net",
+        "covid19-rx.org",
+        "bluekai.com",
+        "addthisedge.com",
+        "ateam-oracle.com",
+        "oraclefoundation.org",
+        "en25.com",
+        "oracle.com",
+        "responsys.net",
+        "eloqua.com",
+        "addthis.com.edgekey.net",
+        "oraclecloud.com",
+        "covid19rx.org",
+        "oracleinfinity.io",
+        "addthiscdn.com",
+        "a1cbafa5ea9a6480cb8e9ffba46cbad9-466059813.us-west-2.elb.amazonaws.com",
+        "oracle"
+      ]
+    }
+  ],
+  "version": 2
+}

@@ -1,0 +1,36 @@
+{
+  "rules": [
+    {
+      "domain_suffix": [
+        "joyy.com",
+        "yystatic.com",
+        "yy.com.cn",
+        "joyyinc.com",
+        "c19ce66ff87253fdda68740edcb7ce3b.v.smtcdns.net",
+        "dwstatic.com",
+        "yy.com",
+        "hiido.com",
+        "blogchina.org",
+        "pikoplay.com",
+        "zhiniu8.com",
+        "5253.com",
+        "hiido.cn",
+        "bigda.com",
+        "duowan.com",
+        "huanju.net",
+        "hiido.net",
+        "bcshipgo.com",
+        "yygamedev.com",
+        "huanju.cn",
+        "vooedit.com",
+        "joyyued.com",
+        "yyclouds.com",
+        "huanjuyun.com",
+        "duowan.cn",
+        "chinaduo.com",
+        "duowan.com.cn"
+      ]
+    }
+  ],
+  "version": 2
+}

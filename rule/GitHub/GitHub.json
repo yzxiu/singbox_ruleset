@@ -1,0 +1,42 @@
+{
+  "rules": [
+    {
+      "domain_keyword": [
+        "github"
+      ],
+      "domain_suffix": [
+        "atom.io",
+        "github.community",
+        "npmjs.com",
+        "github.com",
+        "rawgithub.com",
+        "thegithubshop.com",
+        "github-atom-io-herokuapp-com.freetls.fastly.net",
+        "githubapp.com",
+        "myoctocat.com",
+        "rawgit.com",
+        "git.io",
+        "npm.community",
+        "githubnext.com",
+        "opensource.guide",
+        "repo.new",
+        "dependabot.com",
+        "ghcr.io",
+        "github.io",
+        "github.dev",
+        "github-avatars.oss-cn-hongkong.aliyuncs.com",
+        "github.blog",
+        "github-cloud.s3.amazonaws.com",
+        "githubhackathon.com",
+        "githubassets.com",
+        "githubuniverse.com",
+        "githubpreview.dev",
+        "githubstatus.com",
+        "githubusercontent.com",
+        "githubcopilot.com",
+        "npmjs.org"
+      ]
+    }
+  ],
+  "version": 2
+}

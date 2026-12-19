@@ -1,0 +1,23 @@
+{
+  "rules": [
+    {
+      "domain_suffix": [
+        "mcadn.cn",
+        "fastcdn.com.cn",
+        "dlgslb.cn",
+        "acadn.com",
+        "dlgslb.net",
+        "acadn.cn",
+        "bbbcdns.com",
+        "dwion.com",
+        "flxdns.com",
+        "globalcdn.cn",
+        "tlgslb.cn",
+        "fastcdn.com",
+        "flxdns.cn",
+        "tlgslb.com"
+      ]
+    }
+  ],
+  "version": 2
+}

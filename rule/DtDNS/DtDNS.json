@@ -1,0 +1,26 @@
+{
+  "rules": [
+    {
+      "domain_suffix": [
+        "b0ne.com",
+        "darktech.org",
+        "effers.com",
+        "deaftone.com",
+        "dtdns.net",
+        "4irc.com",
+        "gotgeeks.com",
+        "etowns.org",
+        "slyip.com",
+        "etowns.net",
+        "slyip.net",
+        "suroot.com",
+        "3d-game.com",
+        "dtdns.com",
+        "chatnook.com",
+        "flnet.org",
+        "scieron.com"
+      ]
+    }
+  ],
+  "version": 2
+}

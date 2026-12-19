@@ -1,0 +1,38 @@
+{
+  "rules": [
+    {
+      "domain_suffix": [
+        "doticloud.com",
+        "ctripteam.com",
+        "hhtravel.com.tw",
+        "ctrip.cn",
+        "ctripbiz.com",
+        "ctrip.com.hk",
+        "izuchebao.com",
+        "colinker.com",
+        "skysea.com",
+        "vipdlt.com",
+        "trip.com",
+        "ctrip.com",
+        "suanya.cn",
+        "toptown.cn",
+        "easytrip.com",
+        "ctripbuy.hk",
+        "toursbms.com",
+        "suanya.com",
+        "tripcdn.com",
+        "ctrip.co.id",
+        "ctrip.sg",
+        "ctrip.co.th",
+        "lvtds.com",
+        "c-ctrip.com",
+        "ctrip.co.kr",
+        "hhtravel.com",
+        "tieyou.com",
+        "shuntu.cn",
+        "ctrip.my"
+      ]
+    }
+  ],
+  "version": 2
+}

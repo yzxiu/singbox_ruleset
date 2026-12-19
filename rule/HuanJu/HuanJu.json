@@ -1,0 +1,29 @@
+{
+  "rules": [
+    {
+      "domain_suffix": [
+        "yystatic.com",
+        "yy.com.cn",
+        "c19ce66ff87253fdda68740edcb7ce3b.v.smtcdns.net",
+        "dwstatic.com",
+        "yy.com",
+        "hiido.com",
+        "blogchina.org",
+        "zhiniu8.com",
+        "5253.com",
+        "hiido.cn",
+        "duowan.com",
+        "huanju.net",
+        "hiido.net",
+        "yygamedev.com",
+        "huanju.cn",
+        "yyclouds.com",
+        "huanjuyun.com",
+        "duowan.cn",
+        "chinaduo.com",
+        "duowan.com.cn"
+      ]
+    }
+  ],
+  "version": 2
+}

@@ -1,0 +1,20 @@
+{
+  "rules": [
+    {
+      "domain_suffix": [
+        "slack-core.com",
+        "slackdemo.com",
+        "slackb.com",
+        "slackhq.com",
+        "slack-redir.net",
+        "slack-files.com",
+        "slack-msgs.com",
+        "slackcertified.com",
+        "slack.com",
+        "slack-imgs.com",
+        "slack-edge.com"
+      ]
+    }
+  ],
+  "version": 2
+}

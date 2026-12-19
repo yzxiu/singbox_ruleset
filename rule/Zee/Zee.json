@@ -1,0 +1,31 @@
+{
+  "rules": [
+    {
+      "domain_suffix": [
+        "itripto.com",
+        "careerfundas.com",
+        "zee.com",
+        "oncars.in",
+        "zeeentertainment.com",
+        "prepsure.com",
+        "dnaindia.com",
+        "ind.sh",
+        "indiancolleges.com",
+        "bgr.in",
+        "zeenews-fonts.s3.amazonaws.com",
+        "dnai.in",
+        "cricketcountry.com",
+        "earngeek.com",
+        "zeenews.com",
+        "yo1health.com",
+        "zeebiz.com",
+        "ekhindi.com",
+        "bollywoodlife.com",
+        "wionews.com",
+        "thehealthsite.com",
+        "india.com"
+      ]
+    }
+  ],
+  "version": 2
+}
