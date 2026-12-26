@@ -1,0 +1,32 @@
+{
+  "rules": [
+    {
+      "domain": [
+        "d2f0395ykn6hxb.cloudfront.net"
+      ],
+      "domain_keyword": [
+        "synology"
+      ],
+      "domain_suffix": [
+        "synology.com",
+        "dsmunas.com",
+        "dscloud.mobi",
+        "dscloud.me",
+        "dscloud.biz",
+        "familyds.com",
+        "synology.me",
+        "i234.me",
+        "dsmunas.net",
+        "dsmunas.org",
+        "familyds.net",
+        "synology.cn",
+        "synodns.com",
+        "myds.com",
+        "familyds.org",
+        "diskstation.me",
+        "quickconnect.to"
+      ]
+    }
+  ],
+  "version": 2
+}

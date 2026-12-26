@@ -1,0 +1,49 @@
+{
+  "rules": [
+    {
+      "domain_suffix": [
+        "cbsig.net",
+        "cbsservice.aws.syncbak.com",
+        "cbsplaylistserver.aws.syncbak.com",
+        "pluto.tv",
+        "cbsinteractive.com",
+        "viacomcbspressexpress.com",
+        "cbsnews.com",
+        "cbscorporation.com",
+        "cbsstatic.com",
+        "cbsstore.com",
+        "plutotv.net",
+        "cbsaavideo.com",
+        "viacom.com",
+        "cbsiam.com",
+        "pplusstatic.com",
+        "showtime.com",
+        "cbsi.live.ott.irdeto.com",
+        "cbssvideo.com",
+        "cbspressexpress.com",
+        "cbsimg.net",
+        "cbsradio.com",
+        "cbstelevisioncity.com",
+        "paramountplus.com",
+        "cbsi.com",
+        "paramount.com",
+        "cbsistatic.com",
+        "amlg.io",
+        "cbsivideo.com",
+        "mtvnservices.com",
+        "cbssports.com",
+        "viacbs.com",
+        "cbs.com",
+        "cbsi.video",
+        "viacomcbs.com"
+      ]
+    },
+    {
+      "process_name": [
+        "com.showtime.standalone",
+        "com.cbs.app"
+      ]
+    }
+  ],
+  "version": 2
+}

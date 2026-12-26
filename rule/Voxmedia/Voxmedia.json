@@ -1,0 +1,25 @@
+{
+  "rules": [
+    {
+      "domain_suffix": [
+        "voxmedia.com",
+        "curbed.com",
+        "polygon.com",
+        "voxfieldguide.com",
+        "racked.com",
+        "recode.net",
+        "vox-cdn.com",
+        "sbnation.com",
+        "vox.com",
+        "voxcreative.com",
+        "voxops.net",
+        "eater.com",
+        "funnyordie.com",
+        "cstatic.net",
+        "meridian.net",
+        "theverge.com"
+      ]
+    }
+  ],
+  "version": 2
+}

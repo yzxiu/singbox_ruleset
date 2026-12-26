@@ -1,0 +1,16 @@
+{
+  "rules": [
+    {
+      "domain_suffix": [
+        "gigabyte.cn",
+        "gigabyte.com",
+        "sa78gs.wpc.edgecastcdn.net",
+        "aoruszone.cn",
+        "aorus.com",
+        "sni1dcb6gl.wpc.edgecastcdn.net",
+        "gigabyte2.azureedge.net"
+      ]
+    }
+  ],
+  "version": 2
+}

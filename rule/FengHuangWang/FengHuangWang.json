@@ -1,0 +1,18 @@
+{
+  "rules": [
+    {
+      "domain_suffix": [
+        "fengedu.com",
+        "phoenixtv.com.cn",
+        "ifeng.com",
+        "fengzhibo.com.cn",
+        "ifengimg.com",
+        "fengcx.com",
+        "phoenixtv.com",
+        "phoenixcenter.cn",
+        "ifengweekly.com"
+      ]
+    }
+  ],
+  "version": 2
+}

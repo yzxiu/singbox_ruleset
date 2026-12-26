@@ -1,0 +1,19 @@
+{
+  "rules": [
+    {
+      "domain_suffix": [
+        "villachina.com",
+        "villachina.com.cn",
+        "soufun.com",
+        "soufun.com.cn",
+        "nree.cn",
+        "soufunimg.com",
+        "txsf.com",
+        "fang.com",
+        "hkproperty.com",
+        "houselight.cn"
+      ]
+    }
+  ],
+  "version": 2
+}

@@ -1,0 +1,23 @@
+{
+  "rules": [
+    {
+      "domain_suffix": [
+        "vivo.cn",
+        "vivo.com",
+        "vivosjpt.com",
+        "vsearch.club",
+        "vmic.xyz",
+        "vivoglobal.com",
+        "iqoo.com",
+        "vivo.xyz",
+        "vivo.com.cn",
+        "funtouchos.com",
+        "gdbbk.com",
+        "bbktel.com.cn",
+        "vivotc.com",
+        "bbk.com"
+      ]
+    }
+  ],
+  "version": 2
+}

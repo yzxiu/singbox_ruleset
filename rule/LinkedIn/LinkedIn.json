@@ -1,0 +1,23 @@
+{
+  "rules": [
+    {
+      "domain": [
+        "e122475.dscg.akamaiedge.net",
+        "licdn.cn.cdn20.com",
+        "linkedin.sc.omtrdc.net"
+      ],
+      "domain_suffix": [
+        "licdn.cn",
+        "l-0005.dc-msedge.net",
+        "l-0005.l-msedge.net",
+        "bizographics.com",
+        "licdn.com",
+        "linkedin.at",
+        "linkedin.com",
+        "linkedin.cn",
+        "lnkd.in"
+      ]
+    }
+  ],
+  "version": 2
+}

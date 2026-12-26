@@ -1,0 +1,24 @@
+{
+  "rules": [
+    {
+      "domain_suffix": [
+        "sunlife-everbright.com",
+        "secec.com",
+        "ebscn-am.com",
+        "ebscn.com",
+        "everbright.com",
+        "ebchinaintl.com",
+        "ebf.com.cn",
+        "ebfortune.com",
+        "ebchina.com",
+        "ebtrust.com",
+        "eb-ind.com",
+        "cebbank.com",
+        "ceblease.com",
+        "ebasset.com",
+        "ebfcn.com"
+      ]
+    }
+  ],
+  "version": 2
+}

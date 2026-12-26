@@ -1,0 +1,49 @@
+{
+  "rules": [
+    {
+      "domain_suffix": [
+        "appleworldwidedeveloper.sc.omtrdc.net",
+        "researchkit.cn",
+        "p-events-delivery.akamaized.net",
+        "calendarserver.org",
+        "researchandcare.org",
+        "webkit.org",
+        "courier-push-apple.com.akadns.net",
+        "researchkit.net",
+        "appleworldwidedeveloper.hb-api.omtrdc.net",
+        "macruby.net",
+        "swift.org",
+        "swiftui.cn",
+        "apple.com.akadns.net",
+        "notary-submissions-prod.s3-accelerate.amazonaws.com",
+        "devimages-cdn.apple.com",
+        "servicetalk.io",
+        "macruby.com",
+        "apple-cloudkit.com",
+        "researchkit.tv",
+        "foundationdb.org",
+        "appleswift.com",
+        "webkitgtk.org",
+        "carekit.org",
+        "developerservices2.apple.com",
+        "playgrounds-cdn.apple.com",
+        "researchkit.org",
+        "notary-submissions-prod.s3.us-west-2.amazonaws.com",
+        "apple-mapkit.com",
+        "swiftui.com.cn",
+        "macruby.org",
+        "push-apple.com.akadns.net",
+        "wpewebkit.org",
+        "cups.org",
+        "webobjects.com",
+        "researchkit.com.cn",
+        "devstreaming-cdn.apple.com",
+        "timestamp.apple.com",
+        "macosforge.org",
+        "researchkit.hk",
+        "developer.apple.com"
+      ]
+    }
+  ],
+  "version": 2
+}

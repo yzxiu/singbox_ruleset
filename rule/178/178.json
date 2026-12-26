@@ -1,0 +1,31 @@
+{
+  "rules": [
+    {
+      "domain_suffix": [
+        "stargame.com",
+        "766app.com",
+        "766test.com",
+        "178.com",
+        "carry6.cn",
+        "a9vg.com",
+        "178.net",
+        "bjyueshenzj.com",
+        "psnine.com",
+        "carry6.net",
+        "tgbus.com",
+        "carry6.com",
+        "nga.cn",
+        "766.com",
+        "dospy.com",
+        "766er.com",
+        "nga.wiki",
+        "ngabbs.com",
+        "tgbusdata.cn",
+        "xyous.com",
+        "bigccq.cn",
+        "ngacn.cc"
+      ]
+    }
+  ],
+  "version": 2
+}

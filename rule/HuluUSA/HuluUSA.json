@@ -1,0 +1,66 @@
+{
+  "rules": [
+    {
+      "domain_suffix": [
+        "prod.hjholdings.tv",
+        "hulu.com",
+        "hulugermany.com",
+        "huluitaly.com",
+        "huluad.com",
+        "hulu.sc.omtrdc.net",
+        "hulu.tv",
+        "myhulu.com",
+        "huluim.com",
+        "hulugans.com",
+        "hulurussia.com",
+        "hu1u.com",
+        "hulupurchase.com",
+        "registerhulu.com",
+        "hoolu.com",
+        "callhulu.com",
+        "hulustream.com",
+        "hulu.playback.edge.bamgrid.com",
+        "hulu.hb.omtrdc.net",
+        "hulugo.com",
+        "huloo.tv",
+        "findyourlimits.com",
+        "huloo.cc",
+        "cws-hulu.conviva.com",
+        "wwwhuluplus.com",
+        "huluapp.com",
+        "hulunetwork.com",
+        "freehulu.com",
+        "hulu.us",
+        "hulufree.com",
+        "hulunet.com",
+        "huluteam.com",
+        "112263.com",
+        "joinmaidez.com",
+        "hooloo.tv",
+        "huluqa.com",
+        "huluinstantmessenger.com",
+        "payhulu.com",
+        "hoolu.tv",
+        "huluplus.com",
+        "thehulubraintrust.com",
+        "hulusports.com",
+        "mushymush.tv",
+        "huluasks.com",
+        "assetshuluimcom-a.akamaihd.net",
+        "hulucall.com",
+        "huluaction.com",
+        "hulutv.com",
+        "huluusa.com",
+        "hulupremium.com",
+        "huluspain.com",
+        "originalhulu.com"
+      ]
+    },
+    {
+      "process_name": [
+        "com.hulu.plus"
+      ]
+    }
+  ],
+  "version": 2
+}

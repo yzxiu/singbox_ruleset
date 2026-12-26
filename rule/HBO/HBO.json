@@ -1,0 +1,61 @@
+{
+  "rules": [
+    {
+      "domain_suffix": [
+        "hbomax.com",
+        "execute-api.ap-southeast-1.amazonaws.com",
+        "hbogo.com",
+        "hboasia3-i.akamaihd.net",
+        "nowe.com",
+        "hbo.com.edgesuite.net",
+        "bcbolthboa-a.akamaihd.net",
+        "hbogoasia.ph",
+        "hbogoasia.tw",
+        "now-tv.com",
+        "nowe.hk",
+        "hbogo.eu",
+        "hbogoasia.id",
+        "players.brightcove.net",
+        "youboranqs01.com",
+        "hbounify-prod.evergent.com",
+        "hbogo.co.th",
+        "manifest.prod.boltdns.net",
+        "cf-images.ap-southeast-1.prod.boltdns.net",
+        "hboasia2-i.akamaihd.net",
+        "hboasialive.akamaized.net",
+        "hbogeo.cust.footprint.net",
+        "hbogoasia.com",
+        "hbomaxcdn.com",
+        "hbogoasia.hk",
+        "cinemax.com",
+        "hbo.map.fastly.net",
+        "hbonow.com",
+        "maxgo.com",
+        "hboasia1-i.akamaihd.net",
+        "hbo.com",
+        "hbolb.onwardsmg.com",
+        "now.com",
+        "warnermediacdn.com",
+        "hboasia5-i.akamaihd.net",
+        "hbogoasia.sg",
+        "forthethrone.com",
+        "dai3fd1oh325y.cloudfront.net",
+        "execute-api.us-east-1.amazonaws.com",
+        "hbo.com.c.footprint.net",
+        "max.com",
+        "hbomaxdash.s.llnwi.net",
+        "hboasia.com",
+        "hboasia4-i.akamaihd.net",
+        "now-ashare.com",
+        "now.com.hk",
+        "hbogoprod-vod.akamaized.net"
+      ]
+    },
+    {
+      "process_name": [
+        "com.hbo.hbonow"
+      ]
+    }
+  ],
+  "version": 2
+}

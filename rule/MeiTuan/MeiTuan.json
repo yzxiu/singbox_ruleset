@@ -1,0 +1,16 @@
+{
+  "rules": [
+    {
+      "domain_suffix": [
+        "dianping.com",
+        "mtyun.com",
+        "meituan.net",
+        "meituan.com",
+        "maoyan.com",
+        "sankuai.com",
+        "neixin.cn"
+      ]
+    }
+  ],
+  "version": 2
+}
