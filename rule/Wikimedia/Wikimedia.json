@@ -1,0 +1,29 @@
+{
+  "rules": [
+    {
+      "domain_suffix": [
+        "wikileaks.org",
+        "wikimedia.org",
+        "wmflabs.org",
+        "wikidata.org",
+        "w.wiki",
+        "wikinews.org",
+        "wikiquote.org",
+        "wmcloud.org",
+        "wikipedia.org",
+        "wikiversity.org",
+        "wikisource.org",
+        "wmfusercontent.org",
+        "toolforge.org",
+        "wikibooks.org",
+        "mediawiki.org",
+        "wikimediafoundation.org",
+        "wikipedia.com",
+        "wikimediacloud.org",
+        "wikivoyage.org",
+        "wiktionary.org"
+      ]
+    }
+  ],
+  "version": 2
+}

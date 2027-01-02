@@ -1,0 +1,38 @@
+{
+  "rules": [
+    {
+      "domain_suffix": [
+        "ngaa.com.cn",
+        "sinocache.net",
+        "sinogslb.com",
+        "cngslb.com",
+        "ispcache.net",
+        "cngslb.cn",
+        "sinocache.com.cn",
+        "ngaa.shop",
+        "speedin.shop",
+        "ngaagslb.net",
+        "chinagslb.net",
+        "ngaa.top",
+        "sinogslb.net",
+        "chinagslb.com",
+        "ngaagslb.com",
+        "sinogslb.cn",
+        "cngslb.net",
+        "ngaacdn.com",
+        "chinagslb.cn",
+        "ngaa.org.cn",
+        "ngaa.info",
+        "ngaagslb.cn",
+        "kuaifan.shop",
+        "ngaacdn.net",
+        "ngaa.cn",
+        "ngaa.net.cn",
+        "sinocache.cn",
+        "ngaacdn.cn",
+        "ispcache.cn"
+      ]
+    }
+  ],
+  "version": 2
+}

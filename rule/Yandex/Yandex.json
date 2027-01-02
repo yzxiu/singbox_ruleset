@@ -1,0 +1,63 @@
+{
+  "rules": [
+    {
+      "domain_suffix": [
+        "yandex.fi",
+        "yandex.com.tr",
+        "yandex.md",
+        "yandex.com",
+        "yandex.co.il",
+        "yandex.net",
+        "yadi.sk",
+        "yandex.az",
+        "ya.ru",
+        "yandex.st",
+        "yandex.de",
+        "yandex.ru",
+        "yandex.ua",
+        "yandex.fr",
+        "yandex.sx",
+        "yandex.jobs",
+        "yandex",
+        "yandex.kg",
+        "yandex.by",
+        "yandex.com.ru",
+        "yandex.kz",
+        "yandex.lt",
+        "yandex.lv",
+        "yandex.com.ge",
+        "yandex.com.am",
+        "yastatic.net",
+        "yandex.ee",
+        "yandex.tj",
+        "yandex.aero",
+        "yandex.uz",
+        "yandex.tm",
+        "yandex.com.ua",
+        "yandex.eu",
+        "xn--d1acpjx3f.xn--p1ai"
+      ],
+      "ip_cidr": [
+        "141.8.128.0/18",
+        "199.21.96.0/22",
+        "93.158.128.0/18",
+        "100.43.64.0/19",
+        "199.36.240.0/22",
+        "5.45.192.0/18",
+        "95.108.128.0/17",
+        "178.154.192.0/19",
+        "185.32.187.0/24",
+        "37.9.64.0/18",
+        "178.154.128.0/18",
+        "2a02:6b8::/29",
+        "37.140.128.0/18",
+        "5.255.192.0/18",
+        "213.180.192.0/19",
+        "87.250.224.0/19",
+        "77.88.0.0/18",
+        "2620:10f:d000::/44"
+      ]
+    }
+  ],
+  "version": 2
+}

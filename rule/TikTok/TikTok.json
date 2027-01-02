@@ -1,0 +1,52 @@
+{
+  "rules": [
+    {
+      "domain": [
+        "trae-api-sg.mchost.guru",
+        "p16-tiktokcdn-com.akamaized.net",
+        "lf16-pkgcdn.pitaya-clientai.com",
+        "lf16-effectcdn.byteeffecttos-g.com"
+      ],
+      "domain_keyword": [
+        "musical.ly",
+        "tiktok"
+      ],
+      "domain_suffix": [
+        "trae.ai",
+        "tiktokmusic.app",
+        "ibyteimg.com",
+        "tiktokv.com",
+        "capcutapi.com",
+        "marscode.com",
+        "musical.ly",
+        "tiktokd.org",
+        "capcut.com",
+        "tiktokv.us",
+        "capcutapi.us",
+        "bytedapm.com",
+        "tiktok.com",
+        "bytegecko-i18n.com",
+        "tiktokcdn-us.com",
+        "muscdn.com",
+        "byteoversea.com",
+        "byteintlapi.com",
+        "snssdk.com",
+        "ipstatp.com",
+        "isnssdk.com",
+        "tik-tokapi.com",
+        "capcutstatic.com",
+        "tiktokd.net",
+        "sgpstatp.com",
+        "ibytedtos.com",
+        "ttwebview.com",
+        "tiktokcdn.com"
+      ]
+    },
+    {
+      "process_name": [
+        "com.zhiliaoapp.musically"
+      ]
+    }
+  ],
+  "version": 2
+}

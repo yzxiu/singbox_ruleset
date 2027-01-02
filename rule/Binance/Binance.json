@@ -1,0 +1,21 @@
+{
+  "rules": [
+    {
+      "domain_suffix": [
+        "bnappzh.co",
+        "appsflayer.com",
+        "binance.cloud",
+        "binance.com",
+        "saasexch.cc",
+        "bnbzh.ac",
+        "bnbstatic.com",
+        "binancecnt.com",
+        "binance.me",
+        "saasexch.com",
+        "binancefuture.com",
+        "bntrace.com"
+      ]
+    }
+  ],
+  "version": 2
+}

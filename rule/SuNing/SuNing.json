@@ -1,0 +1,40 @@
+{
+  "rules": [
+    {
+      "domain_suffix": [
+        "suningcdn.cn",
+        "suningmail.com",
+        "cloudytrace.org",
+        "sndlj.cn",
+        "suningdns.net",
+        "suning.com",
+        "wuliuyun.com",
+        "pinjiago.com",
+        "10035.com.cn",
+        "cnsuning.com",
+        "cloudytrace.com",
+        "suningholdings.com",
+        "suninghotel.com",
+        "suningcdn.net",
+        "pinjiago.cn",
+        "snqrc.cn",
+        "suningcdn.com",
+        "chinadzfp.com",
+        "suninggslb.cn",
+        "suningyunyou.com",
+        "suningdns.cn",
+        "suninggslb.net",
+        "cloudytrace.cn",
+        "redbaby.com.cn",
+        "suningestate.com",
+        "suningyunyou.cn",
+        "yifubao.com",
+        "laox.cn",
+        "suningcloud.com",
+        "suning.cn",
+        "suningdns.com"
+      ]
+    }
+  ],
+  "version": 2
+}

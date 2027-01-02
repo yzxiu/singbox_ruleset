@@ -1,0 +1,89 @@
+{
+  "rules": [
+    {
+      "domain": [
+        "lifeatspotify.com",
+        "adeventtracker.spotify.com",
+        "spotify.map.fastlylb.net",
+        "bloodhound.spotify.com",
+        "spotifycdn.net",
+        "spotify.map.fastly.net",
+        "spotifyforbrands.com",
+        "audio-ak-spotify-com.akamaized.net",
+        "tospotify.com",
+        "spotifyjobs.com",
+        "adstudio-assets.scdn.co",
+        "heads-ak-spotify-com.akamaized.net",
+        "pscdn.co",
+        "heads4-ak-spotify-com.akamaized.net",
+        "audio4-ak-spotify-com.akamaized.net",
+        "spoti.fi",
+        "spotify.design",
+        "spotify.com.edgesuite.net",
+        "spotify.com",
+        "byspotify.com",
+        "scdn.co",
+        "spotify.link",
+        "spotifycodes.com",
+        "spotify-everywhere.com",
+        "spotifycharts.com",
+        "cdn-spotify-experiments.conductrics.com",
+        "spotifyforvendors.com",
+        "spotifycdn.com"
+      ],
+      "domain_keyword": [
+        "spotify"
+      ],
+      "domain_suffix": [
+        "spotilocal.com",
+        ".spotifycdn.com",
+        "spotifycdn.net",
+        "spotifyforbrands.com",
+        "audio-ak-spotify-com.akamaized.net",
+        ".byspotify.com",
+        "tospotify.com",
+        ".scdn.co",
+        "spotifyjobs.com",
+        "pscdn.co",
+        ".spotify.com",
+        ".spotify.design",
+        "heads4-ak-spotify-com.akamaized.net",
+        ".spoti.fi",
+        ".spotifycodes.com",
+        "spoti.fi",
+        "spotify.design",
+        "spotifynewsroom.jp",
+        ".spotifycharts.com",
+        "spotify.app.link",
+        "spotify.com",
+        ".pscdn.co",
+        "spotify-com.akamaized.net",
+        "byspotify.com",
+        ".spotify-everywhere.com",
+        "scdn.co",
+        ".spotify.link",
+        ".spotifyforbrands.com",
+        "spotifycodes.com",
+        "spotify-everywhere.com",
+        "spotifycharts.com",
+        ".tospotify.com",
+        ".spotifyjobs.com",
+        ".spotify.com.edgesuite.net",
+        ".spotifycdn.net",
+        "spotifycdn.com",
+        ".spotifyforvendors.com",
+        ".lifeatspotify.com"
+      ],
+      "ip_cidr": [
+        "35.186.224.47/32",
+        "104.154.127.126/32"
+      ]
+    },
+    {
+      "process_name": [
+        "com.spotify.music"
+      ]
+    }
+  ],
+  "version": 2
+}

@@ -1,0 +1,19 @@
+{
+  "rules": [
+    {
+      "domain_keyword": [
+        "speedtest"
+      ],
+      "domain_suffix": [
+        "ooklaserver.net",
+        "speedtestcustom.com",
+        "speed.dler.io",
+        "speedtest.net",
+        "speedtest.co",
+        "fast.com",
+        "speed.cloudflare.com"
+      ]
+    }
+  ],
+  "version": 2
+}

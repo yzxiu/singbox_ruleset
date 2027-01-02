@@ -1,0 +1,17 @@
+{
+  "rules": [
+    {
+      "domain_suffix": [
+        "ypjc.cloud",
+        "360in.com",
+        "yipai360.com",
+        "saladvideo.com",
+        "52photo.com",
+        "yipai.info",
+        "camera360.com",
+        "c360dn.com"
+      ]
+    }
+  ],
+  "version": 2
+}

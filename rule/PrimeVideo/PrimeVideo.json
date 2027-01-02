@@ -1,0 +1,29 @@
+{
+  "rules": [
+    {
+      "domain": [
+        "d25xi40x97liuc.cloudfront.net",
+        "atv-ps.amazon.com",
+        "dmqdd6hw24ucf.cloudfront.net",
+        "d1v5ir2lpwr8os.cloudfront.net",
+        "fls-na.amazon.com",
+        "www.amazon.com",
+        "d22qjgkvxw22r6.cloudfront.net",
+        "avodmp4s3ww-a.akamaihd.net",
+        "d27xxe7juh1us6.cloudfront.net"
+      ],
+      "domain_keyword": [
+        "avoddashs"
+      ],
+      "domain_suffix": [
+        "media-amazon.com",
+        "aiv-cdn.net",
+        "primevideo.com",
+        "pv-cdn.net",
+        "aiv-delivery.net",
+        "amazonvideo.com"
+      ]
+    }
+  ],
+  "version": 2
+}

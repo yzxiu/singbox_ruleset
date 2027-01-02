@@ -1,0 +1,23 @@
+{
+  "rules": [
+    {
+      "domain_suffix": [
+        "9nation.com.au",
+        "nineentertainmentco.com.au",
+        "9news.com.au",
+        "9now.com.au",
+        "nine.com.au",
+        "nineentertainment.com.au",
+        "static9.net.au",
+        "mi9.com.au",
+        "mi9cdn.com",
+        "ninemsn.com.au",
+        "ninemediaroom.com.au",
+        "9cdn.net",
+        "freeviewplus.net.au",
+        "yourtv.com.au"
+      ]
+    }
+  ],
+  "version": 2
+}
